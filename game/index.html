@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Look — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <h1>Second Look <span>Spot the Difference</span></h1>
+  <div id="hud">
+    <div class="pill" id="level-pill">Level 1 · Night City</div>
+    <div class="pill big" id="remaining-pill">🔍 <b id="remaining">3</b> left</div>
+    <div class="pill" id="score-pill">Score <b id="score">0</b></div>
+    <div class="pill" id="combo-pill">Combo <b id="combo">×1</b></div>
+    <div class="pill" id="timer-pill">⏱ <b id="timer">--</b></div>
+    <div class="pill" id="lives-pill">♥♥♥</div>
+  </div>
+</header>
+
+<main id="stage">
+  <figure class="panel-wrap">
+    <canvas id="panel-left" width="640" height="480"></canvas>
+    <figcaption>Original</figcaption>
+  </figure>
+  <figure class="panel-wrap">
+    <canvas id="panel-right" width="640" height="480"></canvas>
+    <figcaption>Twin — spot what changed</figcaption>
+  </figure>
+  <div id="banner" class="hidden">
+    <h2 id="banner-title">Level clear!</h2>
+    <div id="banner-stars">★★★</div>
+    <p id="banner-text"></p>
+    <button id="banner-btn">Next level →</button>
+  </div>
+</main>
+
+<footer id="controls">
+  <button id="hint-btn">💡 Hint (<span id="hints-left">3</span>) <kbd>H</kbd></button>
+  <button id="restart-btn">↻ Restart <kbd>R</kbd></button>
+  <button id="mode-btn">Mode: <b id="mode-label">Relax</b></button>
+  <button id="levels-btn">Levels <kbd>L</kbd></button>
+  <span id="message">Click a difference on either picture.</span>
+</footer>
+
+<div id="level-grid" class="hidden"></div>
+
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
